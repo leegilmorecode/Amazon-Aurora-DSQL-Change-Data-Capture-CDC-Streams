@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2024",
+    "lib": ["ES2024"],
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "strict": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "esModuleInterop": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "types": ["node"],
+    "paths": {
+      "@adapters/*": ["./stateless/src/adapters/*"],
+      "@config": ["./stateless/src/config/index.ts"],
+      "@db": ["./stateless/src/db/index.ts"],
+      "@db/*": ["./stateless/src/db/*"],
+      "@domain/*": ["./stateless/src/domain/*"],
+      "@dto/*": ["./stateless/src/dto/*"],
+      "@errors/*": ["./stateless/src/errors/*"],
+      "@schemas/*": ["./stateless/src/schemas/*"],
+      "@shared": ["./stateless/src/shared/index.ts"],
+      "@shared/*": ["./stateless/src/shared/*"],
+      "@use-cases/*": ["./stateless/src/use-cases/*"]
+    }
+  },
+  "exclude": ["node_modules", "cdk.out"]
+}

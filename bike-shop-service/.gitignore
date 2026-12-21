@@ -1,0 +1,11 @@
+*.js
+!vitest.config.js
+*.d.ts
+node_modules
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+
+# deploy outputs (used by the send script)
+cdk-outputs.json
